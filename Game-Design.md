@@ -17,6 +17,17 @@ Super Mario Sunshine, Silent Hill 2, The Stanley Parable
 ## Interactions and Rules
 The player can only run and jump. The map's boundary is determined by a certain fall distance below the lowest platform found in the level. Their movement is limited to solid ground and mid air jumping to traverse solid platforms placed throughout the level. The player can interact with any NPC in a given range.
 
+### Movement
+![image](https://github.com/user-attachments/assets/113554db-def4-43d0-8997-453c08128e05)
+
+In this 3D environment, the player can traverse forward, backwards, left, right, diagonally, and up/down.
+
+### Levels
+There will be one level featuring an array of geometric shapes and platforms to challenge the player.
+
+### Lives
+Each player starts with 5 lives and will lose 1 if they fall below a certain threshold, being a set amount of distance below the lowest platform in the level.
+
 ## Objectives and Conflict
 The objective is to progress through the given level and find an exit or end. Story wise, the goal is to find your daughter. The player can lose when their life count drops to 0, resulting in a game over. The player will start with 5 lives and will lose one each time they go a set distance below the lowest platform in the level. There are life-ups placed throughout the level along with checkpoints to counteract this.
 
