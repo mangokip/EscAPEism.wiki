@@ -1,3 +1,3 @@
 ## Table of Contents
-- [https://github.com/mangokip/EscAPEism/wiki/Title-Page](Title Page)
-- [https://github.com/mangokip/EscAPEism/wiki/Game-Design](Game Design)
+- [Title Page](https://github.com/mangokip/EscAPEism/wiki/Title-Page)
+- [Game Design](https://github.com/mangokip/EscAPEism/wiki/Game-Design)
