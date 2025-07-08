@@ -63,7 +63,7 @@ Required Components:
 - Audio Source
 
 Related GOs:
-- Children ->  Main Camera, Texture Mesh
+- Children ->  Texture Mesh
 - Associations -> Canvas, Main Level Scene
 
 ## **Mystery Girl Texture Mesh (Prefab)**:
