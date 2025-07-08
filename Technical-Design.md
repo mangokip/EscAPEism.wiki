@@ -160,3 +160,164 @@ Handles all interactions with the main menu screen.
 Required Components:
 - Main Menu Manager
 
+# **Component List**
+## User Input
+
+Handles player input to move model
+
+Requirements: 
+- Rigid Body
+
+Provided by the Engine, but will be tweaked for production.
+
+TODO: FLowchart
+
+## Life System
+
+Handles player life count
+
+Requirements:
+- Level Manager Game Object
+- Canvas Game Object
+- Player Collision
+
+If the player is detected to not have any collision with platforms, and is at a specific height below the lowest platform in the world for more than 3 seconds, then the player is off the stage and loses a life.
+
+TODO: Flowchart
+
+## Player Collisions
+
+Handles collisions from the engine collider to detect if player is on a platform and not falling below a certain threshold. This will also prevent the player from walking through irregular parts of the platforms such as a wall.
+
+Requirements:
+- Life System
+- Audio Source
+
+TODO: Flowchart
+
+## End Door Collision
+
+Detects if player reached the end of the world, which is a door object.
+
+Requirements:
+- Level Manager
+
+TODO: Flowchart
+
+## Pause Menu
+
+Handles when the player needs to suspend gameplay.
+
+Requirements:
+- GUI Label
+
+TODO: Flowchart
+
+## Main Level Scene
+
+The overarching world the player is traversing, a single stage. This will also contain rules and check for if the player has reached the end.
+
+Requirements:
+- GUI Label
+- Ending Cutscene Game Object
+
+TODO: Flowchart
+
+## Main Menu
+
+Handles main menu input and display
+
+## End Screen
+
+Displays after ending cutscene is over
+
+## Game Over 
+
+Displays when player life count hits the negatives
+
+## Settings
+
+Displays when the player needs to change settings from the main menu or pause menu
+
+## Transform (Provided by UE5)
+
+Changes data of player and platforms
+
+## Rigid Body (Provided by UE5)
+
+Handles player model physics
+
+Requirements:
+- Location
+- Spin
+
+## Collider (Provided by UE5)
+
+Detects player collision with platforms
+
+Requirements:
+- Location
+
+## Audio Source (Provided by UE5)
+
+References to audio and SFX / Music
+
+Requirements:
+- Audio Asset
+
+## Texture Mesh (Provided by UE5)
+
+Image / model asset for player and platforms
+
+Requirements:
+- Location
+- Texture Mesh Asset
+
+Applicable through UE5, but produced in Blender for player and in engine for platforms.
+
+## Animator (Provided by UE5)
+
+Controls animations for player and platforms
+
+Requirements:
+- Controller
+- Texture Mesh Animations
+
+## Camera (Provided by UE5)
+
+Third person lens for the player to traverse
+
+## Audio Listener (Provided by UE5)
+
+Tracks audio for game
+
+## Canvas Renderer (Provided by UE5)
+
+Draws GUI elements
+
+Requirements:
+- Render Camera
+
+## GUI Label (Provided by UE5)
+
+Displays text for GUI
+
+## GUI Image (Provided by UE5)
+
+Displays image for GUI
+
+Requirements:
+- Sprite Asset
+
+## Rectangle Transform (Provided by UE5)
+
+The canvas will use this to track player location in reference to platforms
+
+## GUI Button (Provided by UE5)
+
+Button GUI for player
+
+Requirements:
+- On Click
+- Location
+
