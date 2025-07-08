@@ -1,0 +1,134 @@
+# **Visual Assets**
+
+## Earl Model
+
+This is the model for the main player, and can run and jump.
+
+Format: .blnd
+
+Animated Sequence: Idle, run, jump
+
+Concept Art:
+
+Insert image
+
+## Earl Texture Mesh
+
+This is the texture applied to Earl's model.
+
+Format: .png
+
+UV Map for specific parts:
+
+Insert image
+
+## Mystery Girl Model
+
+A mysterious NPC model related to the story.
+
+Format: .blnd
+
+Animated Sequences: Idle
+
+Concept Art:
+
+Insert image
+
+## Platform Model
+
+This model will vary platform by platform and acts as what the player must traverse.
+
+Format: .blnd (or UE5 model)
+
+Concept Art:
+
+insert image
+
+## World Background
+
+This will be a static (potentially animated) background to serve as the "void" that surrounds the world.
+
+Format: PNG / GIF
+
+Concept Art:
+
+insert image
+
+## Main Menu Background
+
+Main Menu screen for the player.
+
+Format: PNG
+
+## Game Over Background
+
+Game Over screen for when the player life count is negative.
+
+Format: PNG
+
+## End Door
+
+The objective that the player is trying to reach.
+
+Format: .blnd
+
+## End Cutscene
+
+The final cutscene which wraps up the game's small story.
+
+Format: .blnd, GIF, MOV, MP4
+
+## End Screen Background
+
+The "victory" screen after the final cutscene ends.
+
+Format: PNG
+
+## Settings Background
+
+Settings Menu for the player.
+
+Format: PNG
+
+## Text Font
+
+The font used for all text elements. This will be free fonts available in the game engine or other software.
+
+Format: FONT
+
+# Audio Assets
+## Main Menu Music
+
+Theme song of the game.
+
+Format: MP3
+
+## World Music
+
+Overarching music for the main world.
+
+Format: MP3
+
+## Game Over Music
+
+Short clip signifying a game over.
+
+Format: MP3
+
+## Thud SFX
+
+Plays when the player lands on a platform.
+
+Format: MP3
+
+## Player Idle Sound
+
+Plays occasionally when the player is idle.
+
+Format: MP3
+
+## Player Jump Sound
+
+Plays when the player jumps.
+
+Format: MP3
