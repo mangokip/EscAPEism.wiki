@@ -39,7 +39,7 @@ Related GOs:
 - Children -> Main Camera, Texture Mesh
 - Associations -> Canvas, Level Manager
 
-## **Earl Texture Mesh**:
+## **Earl Texture Mesh (Prefab)**:
 
 This is the texture mesh used for Earl's model.
 
@@ -51,7 +51,7 @@ Required Components:
 Related GOs:
 - Parent -> Player
 
-## **Mystery Girl**
+## **Mystery Girl (Prefab)**:
 
 This is a story related NPC who will only be able to be talked to for story elements.
 
@@ -66,7 +66,7 @@ Related GOs:
 - Children ->  Main Camera, Texture Mesh
 - Associations -> Canvas, Main Level Scene
 
-## **Mystery Girl Texture Mesh**
+## **Mystery Girl Texture Mesh (Prefab)**:
 
 The texture mesh for her model.
 
