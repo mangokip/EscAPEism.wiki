@@ -118,6 +118,7 @@ The main overarching level of the demo that the player is traversing through.
 
 Required Components: 
 - Level Manager
+- Pause Menu
 
 Related GOs:
 - Associations -> Canvas
