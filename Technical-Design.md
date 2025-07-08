@@ -42,6 +42,7 @@ Related GOs:
 ## **Earl Texture Mesh**:
 
 This is the texture mesh used for Earl's model.
+
 Required Components:
 - Transform
 - Mesh
@@ -49,6 +50,41 @@ Required Components:
 
 Related GOs:
 - Parent -> Player
+
+## **Mystery Girl**
+
+This is a story related NPC who will only be able to be talked to for story elements.
+
+Required Components:
+- NPC Manager 
+- Rigid Body
+- Collider
+- Player Collisions
+- Audio Source
+
+Related GOs:
+- Children ->  Main Camera, Texture Mesh
+- Associations -> Canvas, Main Level Scene
+
+## **Mystery Girl Texture Mesh**
+
+The texture mesh for her model.
+
+Required Components:
+- Transform
+- Mesh
+- Animator
+
+## **NPC Manager**
+
+Detects interaction with an NPC and their location
+
+Required Components:
+- Transform
+- User Input
+
+Related GOs:
+- Associations -> Canvas
 
 ## **Main Camera**:
 
