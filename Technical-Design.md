@@ -222,13 +222,29 @@ TODO: Flowchart
 
 ## Player Collisions
 
-Handles collisions from the engine collider to detect if player is on a platform and not falling below a certain threshold. This will also prevent the player from walking through irregular parts of the platforms such as a wall.
+Handles collisions from the engine collider to detect if player is on a platform and not falling below a certain threshold. This will also prevent the player from walking through irregular parts of the platforms such as a wall. Also detects NPC collision
 
 Requirements:
 - Life System
 - Audio Source
 
 TODO: Flowchart
+
+## NPC Interaction
+
+Handles NPC dialogue and interaction.
+
+Requirements: 
+- User Input
+- Canvas GUI
+- Audio Source
+
+## NPC Spawning
+
+Handles NPC placement.
+
+Requirements:
+- Level Manager
 
 ## End Door Collision
 
