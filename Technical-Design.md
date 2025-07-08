@@ -56,14 +56,13 @@ Related GOs:
 This is a story related NPC who will only be able to be talked to for story elements.
 
 Required Components:
-- NPC Manager 
 - Rigid Body
 - Collider
 - Player Collisions
 - Audio Source
 
 Related GOs:
-- Children ->  Texture Mesh
+- Children ->  Texture Mesh, NPC Manager
 - Associations -> Canvas, Main Level Scene
 
 ## **Mystery Girl Texture Mesh (Prefab)**:
