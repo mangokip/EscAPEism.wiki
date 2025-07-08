@@ -82,6 +82,7 @@ A door at the end of the main level that signifies the end.
 
 Required Components:
 - Transform
+- End Door Collision
 - Collider
 - Animator
 - Texture Mesh
