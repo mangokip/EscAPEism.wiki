@@ -10,7 +10,8 @@ Animated Sequence: Idle, run, jump
 
 Concept Art:
 
-Insert image
+![image](https://github.com/user-attachments/assets/50aa3d14-f33a-4c16-8509-13ec15b26c46)
+
 
 ## Earl Texture Mesh
 
