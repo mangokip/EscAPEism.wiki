@@ -3,7 +3,8 @@
 - Unreal Engine 5
 - Aseprite
 - Blender
-- OpenMGT
+- FruityLoops Studio
+- KidPix4 Deluxe
 
 For Windows 10/11
 
