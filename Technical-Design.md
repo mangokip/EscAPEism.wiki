@@ -230,6 +230,8 @@ Requirements:
 - Life System
 - Audio Source
 
+![image](https://github.com/user-attachments/assets/5b1df495-a257-4757-90cb-5eeea7903f6f)
+
 ## NPC Interaction
 
 Handles NPC dialogue and interaction.
