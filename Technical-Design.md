@@ -206,7 +206,8 @@ Requirements:
 
 Provided by the Engine, but will be tweaked for production.
 
-TODO: FLowchart
+![image](https://github.com/user-attachments/assets/4708c458-2b50-41a0-b651-97042a021c33)
+
 
 ## Life System
 
@@ -219,7 +220,7 @@ Requirements:
 
 If the player is detected to not have any collision with platforms, and is at a specific height below the lowest platform in the world for more than 3 seconds, then the player is off the stage and loses a life.
 
-TODO: Flowchart
+![image](https://github.com/user-attachments/assets/fdb79f60-79fa-4ff3-a2ca-398b93dd346b)
 
 ## Player Collisions
 
@@ -229,8 +230,6 @@ Requirements:
 - Life System
 - Audio Source
 
-TODO: Flowchart
-
 ## NPC Interaction
 
 Handles NPC dialogue and interaction.
@@ -239,6 +238,8 @@ Requirements:
 - User Input
 - Canvas GUI
 - Audio Source
+
+TODO
 
 ## NPC Spawning
 
