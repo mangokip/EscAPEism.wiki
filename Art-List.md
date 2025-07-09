@@ -61,6 +61,9 @@ Main Menu screen for the player.
 
 Format: PNG
 
+![image](https://github.com/user-attachments/assets/c90be5f9-caa6-40ff-8651-80a381e94b06)
+
+
 ## Game Over Background
 
 Game Over screen for when the player life count is negative.
