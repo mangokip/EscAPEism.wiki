@@ -1,6 +1,6 @@
 # Software / Tools 
 - C++
-- Unreal Engine 5
+- Unreal Engine 5.6
 - Aseprite
 - Blender
 - FruityLoops Studio
