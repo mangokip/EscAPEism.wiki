@@ -26,19 +26,49 @@ Insert image
 
 Produced in Blender
 
+## Earl RUN Animation
+
+Earl's moving (default is run) animation.
+
+Format: .blnd
+
+## Earl JUMP Animation
+
+Earl's jumping animation.
+
+Format: .blnd
+
+## Earl IDLE Animation
+
+Plays when Earl is idle for more than 5 seconds.
+
+Format: .blnd
+
 ## Mystery Girl Model
 
 A mysterious NPC model related to the story.
 
 Format: .blnd
 
-Animated Sequences: Idle
+Animated Sequences: Idle, talk
 
 Concept Art:
 
 Insert image
 
 Produced in Blender
+
+## Mystery Girl IDLE Animation
+
+Plays at all times for Mystery Girl.
+
+Format: .blnd
+
+## Mystery Girl TALK Animation
+
+Plays when the player is interacting with this NPC.
+
+Format: .blnd
 
 ## Platform Model
 
@@ -164,6 +194,14 @@ Produced in FL Studio
 ## Player Fall SFX
 
 Plays when player is falling for more than 1.5 seconds.
+
+Format: MP3
+
+Produced in FL Studio
+
+## NPC Talk SFX
+
+Pitch varies depending on NPC.
 
 Format: MP3
 
