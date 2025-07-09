@@ -129,7 +129,7 @@ Format: MP3
 
 Produced in FL Studio
 
-## Game Over Music
+## Game Over SFX
 
 Short clip signifying a game over.
 
@@ -145,7 +145,7 @@ Format: MP3
 
 Produced in FL Studio
 
-## Player Idle Sound
+## Player Idle SFX
 
 Plays occasionally when the player is idle.
 
@@ -153,9 +153,17 @@ Format: MP3
 
 Produced in FL Studio
 
-## Player Jump Sound
+## Player Jump SFX
 
 Plays when the player jumps.
+
+Format: MP3
+
+Produced in FL Studio
+
+## Player Fall SFX
+
+Plays when player is falling for more than 1.5 seconds.
 
 Format: MP3
 
