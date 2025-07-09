@@ -239,7 +239,8 @@ Requirements:
 - Canvas GUI
 - Audio Source
 
-TODO
+![image](https://github.com/user-attachments/assets/34331f4c-eb62-4766-a88f-6f0d63c483af)
+
 
 ## NPC Spawning
 
@@ -255,16 +256,12 @@ Detects if player reached the end of the world, which is a door object.
 Requirements:
 - Level Manager
 
-TODO: Flowchart
-
 ## Pause Menu
 
 Handles when the player needs to suspend gameplay.
 
 Requirements:
 - GUI Label
-
-TODO: Flowchart
 
 ## Main Level Scene
 
