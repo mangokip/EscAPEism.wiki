@@ -12,6 +12,7 @@ Concept Art:
 
 ![image](https://github.com/user-attachments/assets/50aa3d14-f33a-4c16-8509-13ec15b26c46)
 
+Produced in Blender
 
 ## Earl Texture Mesh
 
@@ -22,6 +23,8 @@ Format: .png
 UV Map for specific parts:
 
 Insert image
+
+Produced in Blender
 
 ## Mystery Girl Model
 
@@ -35,6 +38,8 @@ Concept Art:
 
 Insert image
 
+Produced in Blender
+
 ## Platform Model
 
 This model will vary platform by platform and acts as what the player must traverse.
@@ -44,6 +49,8 @@ Format: .blnd (or UE5 model)
 Concept Art:
 
 insert image
+
+Produced in Blender / UE5.6
 
 ## World Background
 
@@ -55,6 +62,8 @@ Concept Art:
 
 ![image](https://github.com/user-attachments/assets/601278b0-38e8-4f60-ad32-820a963c0e13)
 
+Produced in KidPix4 Deluxe
+
 ## Main Menu Background
 
 Main Menu screen for the player.
@@ -63,6 +72,7 @@ Format: PNG
 
 ![image](https://github.com/user-attachments/assets/c90be5f9-caa6-40ff-8651-80a381e94b06)
 
+Produced in Aseprite
 
 ## Game Over Background
 
@@ -96,6 +106,7 @@ Format: PNG
 
 ![image](https://github.com/user-attachments/assets/ce2cc243-3031-4f99-84a8-370cd0349788)
 
+Produced in Aseprite
 
 ## Text Font
 
@@ -116,11 +127,15 @@ Overarching music for the main world.
 
 Format: MP3
 
+Produced in FL Studio
+
 ## Game Over Music
 
 Short clip signifying a game over.
 
 Format: MP3
+
+Produced in FL Studio
 
 ## Thud SFX
 
@@ -128,14 +143,20 @@ Plays when the player lands on a platform.
 
 Format: MP3
 
+Produced in FL Studio
+
 ## Player Idle Sound
 
 Plays occasionally when the player is idle.
 
 Format: MP3
 
+Produced in FL Studio
+
 ## Player Jump Sound
 
 Plays when the player jumps.
 
 Format: MP3
+
+Produced in FL Studio
