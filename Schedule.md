@@ -1,4 +1,4 @@
-# ** ----- Team Tasks ----- **
+# **----- Team Tasks -----**
 - Week 1:
     N/A - First Week of class
 - Week 2:
@@ -18,7 +18,7 @@
     1. Submit Final Game Demo!!!
     2. Include Post Mortem / Trailer
 
-# ** ----- Programming Tasks ----- **
+# **----- Programming Tasks -----**
 - Week 1:
     1. Open new Unreal Engine 5 Project
     2. Set up test sandbox
@@ -46,7 +46,7 @@
 - Week 6:
     1. Release demo as Windows .exe
 
-# ** ----- Art Tasks ----- **
+# **----- Art Tasks -----**
 - Week 1:
     1. Make Blender model for Player
     2. Texture model for Player
@@ -74,7 +74,7 @@
 - Week 6:
     1. Last minute tweaks to art
     2. Make sure art isn't causing issues 
-# ** ----- Testing Tasks ----- **
+# ** -----Testing Tasks -----**
 - Week 1:
     1. Make sure UE5 project loads
     2. Test Model in UE5
